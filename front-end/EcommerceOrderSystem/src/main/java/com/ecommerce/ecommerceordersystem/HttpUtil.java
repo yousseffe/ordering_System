@@ -60,12 +60,5 @@ public class HttpUtil {
     }
     
      
-    public static boolean isServiceAvailable(String serviceUrl) {
-        try {
-            String response = sendGet(serviceUrl + "/health");
-            return response != null && response.contains("running");
-        } catch (Exception e) {
-            return false;
-        }
-    }
+
 }

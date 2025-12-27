@@ -41,6 +41,3 @@ def register_routes(app):
                 "error": f"Server error: {str(e)}"
             }), 500
     
-    @app.route("/health", methods=["GET"])
-    def health_check():
-        return jsonify({"status": "Pricing Service is running", "port": 5003}), 200
